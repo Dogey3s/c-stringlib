@@ -1,0 +1,5 @@
+# Windows / GCC
+*.exe
+*.o
+*.obj
+*.pdb
